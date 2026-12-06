@@ -11,11 +11,11 @@ permissions: {}
 
 jobs:
   check:
-    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/check.yml@6bf36eb2f06db5cfee754b34f0fd3a0783f0dcb5 # v0.6.178
+    uses: NDDev-Technocracy-OpenNetwork/nddev-ci/.github/workflows/check.yml@ea3848324ef742e989c85e48594fe49f6bc3adfb # v0.6.197
     permissions:
       contents: read
     with:
       fetch-depth: 0
       python-version: '3.15.2'
-      tools: zizmor@1.32.0
+      tools: zizmor@1.33.1
       tool-assets: .github/source-tools.json
